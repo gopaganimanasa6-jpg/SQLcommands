@@ -20,4 +20,5 @@
 ✔ Created a populated database with clean and consistent data  
 ✔ Defined Insert,update,delete commands and handle NULL values
 ✔ Designed a well structured table  
+
 ✔ Organized and submitted files via GitHub
