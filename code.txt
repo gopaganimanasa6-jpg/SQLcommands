@@ -1,0 +1,51 @@
+CREATE TABLE Employees (
+    EmployeeID INT PRIMARY KEY AUTO_INCREMENT,
+    Name VARCHAR(100) NOT NULL,
+    Age INT DEFAULT 25,
+    Email VARCHAR(100) DEFAULT NULL,
+    Department VARCHAR(50) DEFAULT 'General'
+);
+
+
+INSERT INTO Employees (Name, Age, Email, Department)
+VALUES 
+('Alice Johnson', 30, 'alice@example.com', 'HR'),
+('David Miller', 27, 'david.m@example.com', 'Finance');
+
+
+INSERT INTO Employees (Name, Age, Department)
+VALUES 
+('Bob Smith', 28, 'IT');
+
+
+INSERT INTO Employees (Name, Department)
+VALUES 
+('Charlie Davis', 'Marketing');
+
+
+INSERT INTO Employees (Name, Age, Email)
+VALUES 
+('Eve Watson', 32, 'eve.w@example.com');
+
+
+INSERT INTO Employees (Name)
+VALUES 
+('Frank Green');
+
+
+UPDATE Employees
+SET Email = 'bob.smith@example.com'
+WHERE Name = 'Bob Smith';
+
+-- Update department for Frank Green
+UPDATE Employees
+SET Department = 'Operations'
+WHERE Name = 'Frank Green';
+
+-
+DELETE FROM Employees
+WHERE Department = 'Marketing';
+
+
+DELETE FROM Employees
+WHERE Name = 'David Miller';

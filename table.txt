@@ -1,0 +1,6 @@
+| EmployeeID | Name          | Age | Email                                                 | Department |
+| ---------- | ------------- | --- | ----------------------------------------------------- | ---------- |
+| 1          | Alice Johnson | 30  | [alice@example.com](mailto:alice@example.com)         | HR         |
+| 3          | Bob Smith     | 28  | [bob.smith@example.com](mailto:bob.smith@example.com) | IT         |
+| 5          | Eve Watson    | 32  | [eve.w@example.com](mailto:eve.w@example.com)         | General    |
+| 6          | Frank Green   | 25  | NULL                                                  | Operations |
